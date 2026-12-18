@@ -13,3 +13,15 @@
 ## Hosting
 
 Live at https://arkan.elwazir.org (self-hosted). Deploy with `scripts/deploy_elwazir.sh` (needs `cloudflared` and SSH access to the host).
+
+## Run locally
+
+No build step: it is plain HTML/CSS/ES modules. Serve the folder with any static server, e.g.
+
+```bash
+python3 -m http.server 8080   # then open http://localhost:8080/
+```
+
+## Deploy
+
+`scripts/deploy_elwazir.sh` stages `index.html`, `styles.css`, `manifest.json`, `sw.js`, `js/` and `icons/` and rsyncs them to the host. Bump `CACHE_NAME` in `sw.js` when shipping changes so installed clients refresh.

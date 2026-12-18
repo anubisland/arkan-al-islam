@@ -1,4 +1,4 @@
-const CACHE_NAME = 'anubisland-arkan-v4';
+const CACHE_NAME = 'anubisland-arkan-v5';
 const ASSETS = [
   './',
   './index.html',
@@ -41,7 +41,7 @@ self.addEventListener('fetch', (event) => {
           }
           return response;
         })
-        .catch(() => cached);
+        .catch(() => cached || (event.request.mode === 'navigate' ? caches.match('./index.html') : undefined));
       return cached || networked;
     })
   );
