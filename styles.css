@@ -916,3 +916,9 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Keyboard focus indicator */
+:focus-visible {
+  outline: 3px solid #d4a017;
+  outline-offset: 2px;
+}
