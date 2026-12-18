@@ -9,3 +9,7 @@
 - **التطبيق والتنبيهات**: قائمة متابعة عملية للعبادات، وتنبيهات حول الأخطاء الشائعة وتصحيحها على هدي السنة.
 - **تجربة قراءة مخصصة**: تغيير نوع الخط (5 خطوط)، وحجم الخط (4 أحجام)، والوضع الداكن والفاتح، والتبديل الفوري بين العربية والإنجليزية.
 - **جميع الحقوق محفوظة لشركة AnubisLand**.
+
+## Hosting
+
+Live at https://arkan.elwazir.org (self-hosted). Deploy with `scripts/deploy_elwazir.sh` (needs `cloudflared` and SSH access to the host).
